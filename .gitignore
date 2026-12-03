@@ -10,6 +10,9 @@ Desktop.ini
 # PowerShell test artifacts
 ps3_ui_*.png
 
+# Releases locales
+release/
+
 # IDE/editor
 .vscode/
 .idea/
