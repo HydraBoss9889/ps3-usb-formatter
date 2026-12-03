@@ -1,0 +1,16 @@
+# Logs / temp
+*_log.txt
+*.tmp
+*.bak
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# PowerShell test artifacts
+ps3_ui_*.png
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
